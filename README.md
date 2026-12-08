@@ -1,4 +1,8 @@
-# -yzm101-odev-
+# -yzm101-odev-# 
+YZM101 - Ödev: Algoritma ve Dokümantasyon 
+* Öğrenci Adı Soyadı:** [Eyüp Yasir KORKMAZ]   
+* Öğrenci Numarası:** [260411245]   
+* Seçilen Senaryo:** [Senaryo B]
 #include <stdio.h>
 #include <stdlib.h>
 
