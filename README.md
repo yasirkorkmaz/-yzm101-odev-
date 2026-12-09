@@ -31,7 +31,7 @@ BİTİR
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
 
 * **Akış Şeması Aracı:** draw.io
-* **Kısa Değerlendirme:** (Buraya kendi deneyimini 1-2 cümleyle yaz.)
+* **Kısa Değerlendirme:** (ödev kolaydı ama yüklerken sıkıntı yaşadım inş doğrudur sözde koduda ai böyle söyledi ben normalde direk kodunu yazmıştım)
 
 ## 5. Depo Bağlantısı
 
