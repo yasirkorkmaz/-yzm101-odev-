@@ -1,36 +1,38 @@
-# -yzm101-odev-# 
-YZM101 - Ödev: Algoritma ve Dokümantasyon 
-* Öğrenci Adı Soyadı:** [Eyüp Yasir KORKMAZ]   
-* Öğrenci Numarası:** [260411245]   
-* Seçilen Senaryo:** [Senaryo B]
-#include <stdio.h>
-#include <stdlib.h>
+# YZM101 - Ödev: Algoritma ve Dokümantasyon
 
-/* vize  final not ortalaması */
+* **Öğrenci Adı Soyadı:** Eyüp Yasir KORKMAZ
+* **Öğrenci Numarası:** 260411245
+* **Seçilen Senaryo:** Senaryo B
 
-int main() {
-	float not1,not2,ort;
-	
-	printf("lutfen 1. notu giriniz:");
-	scanf("%f",&not1);
-	
-	printf("lutfen 2. notu giriniz:");
-	scanf("%f",&not2);
-	
-	ort=(not1+not2) / 2;
-	printf("Ortalama: %.2f\n", ort);
-	
-    if (ort >= 90)      printf("AA");
-    else if (ort >= 85) printf("BA");
-    else if (ort >= 80) printf("BB");
-    else if (ort >= 75) printf("CB");
-    else if (ort >= 70) printf("CC");
-    else if (ort >= 65) printf("DC");
-    else if (ort >= 60) printf("DD");
-    else if (ort >= 50) printf("FD");
-    else                printf("FF");
+## 1. Problem Tanımı ve Süreç
+Bu algoritma, öğrencinin vize ve final notlarını girdi olarak alır ve ağırlıklı ortalamayı hesaplar. Ortalama 40'ın altındaysa "Kaldı" çıktısını, 40 ve üzerindeyse ortalamaya karşılık gelen harf notu aralığını üretir.
 
+## 2. Sözde Kod (Pseudocode)
 
-	return 0;
-}
+```text
+BAŞLA
+  GİRDİ: vize, final
+  ortalama = vize * 0.4 + final * 0.6
+  EĞER (ortalama < 40) İSE:
+    ÇIKTI: "Kaldı"
+  DEĞİLSE:
+    EĞER (ortalama >= 85) İSE: harf = "AA"
+    DEĞİLSE EĞER (ortalama >= 70) İSE: harf = "BA-BB"
+    DEĞİLSE EĞER (ortalama >= 55) İSE: harf = "CB-CC"
+    DEĞİLSE: harf = "DC-DD"
+    ÇIKTI: ortalama, harf
+BİTİR
+```
+
+## 3. Akış Şeması (Flowchart)
+
 ![Akış Şeması](akis.png)
+
+## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
+
+* **Akış Şeması Aracı:** draw.io
+* **Kısa Değerlendirme:** (Buraya kendi deneyimini 1-2 cümleyle yaz.)
+
+## 5. Depo Bağlantısı
+
+https://github.com/yasirkorkmaz/yzm101-odev
