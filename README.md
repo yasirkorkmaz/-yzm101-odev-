@@ -33,3 +33,4 @@ int main() {
 
 	return 0;
 }
+![Akış Şeması](akis.png)
